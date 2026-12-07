@@ -16,6 +16,23 @@ The same ticket for a famous attraction can cost very different amounts dependin
 
 Cities: Rome, Paris, London, Barcelona, Amsterdam, New York, Dubai, Istanbul, Prague, Budapest.
 
+## City guides
+
+Practical guides for each city in the dataset, with ticket advice for the attractions above:
+
+| City | Guide | Tickets |
+|---|---|---|
+| Rome | [JustRoma](https://www.justroma.it/) (Italian) | [Biglietti attrazioni Roma](https://www.justroma.it/biglietti/) |
+| Paris | [JustParigi](https://www.justparigi.it/) (Italian) | [Biglietti attrazioni Parigi](https://www.justparigi.it/biglietti/) |
+| London | [London city guide](https://www.justcityguide.com/london/) | [London attraction tickets](https://www.justcityguide.com/london/tickets/) |
+| Barcelona | [Barcelona city guide](https://www.justcityguide.com/barcelona/) | [Barcelona attraction tickets](https://www.justcityguide.com/barcelona/tickets/) |
+| Amsterdam | [Amsterdam city guide](https://www.justcityguide.com/amsterdam/) | [Amsterdam tickets and experiences](https://www.justcityguide.com/amsterdam/amsterdam-tickets-experiences-guide/) |
+| New York | [New York city guide](https://www.justcityguide.com/new-york/) | [New York tickets and experiences](https://www.justcityguide.com/new-york/new-york-tickets-experiences-guide/) |
+| Dubai | [Dubai city guide](https://www.justcityguide.com/dubai/) | [Dubai attraction tickets](https://www.justcityguide.com/dubai/tickets/) |
+| Istanbul | [Istanbul city guide](https://www.justcityguide.com/istanbul/) | |
+| Prague | [Prague city guide](https://www.justcityguide.com/prague/) | |
+| Budapest | [Budapest city guide](https://www.justcityguide.com/budapest/) | |
+
 ## File
 
 `justcityguide-ticket-prices.csv` — one row per offer.
